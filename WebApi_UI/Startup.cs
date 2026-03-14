@@ -68,6 +68,8 @@ namespace WebApi_UI
             }
 
             app.UseHttpsRedirection();
+            app.UseDefaultFiles();
+            app.UseStaticFiles();
             app.UseRouting();
             app.UseOpenApi();
             app.UseSwaggerUi3();
