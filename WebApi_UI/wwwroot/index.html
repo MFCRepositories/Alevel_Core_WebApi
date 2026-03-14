@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alevel Mobile Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="phone-shell">
+    <header class="top-bar">
+      <div>
+        <p class="welcome">Hoş geldin 👋</p>
+        <h1>Alevel Mobile</h1>
+      </div>
+      <button class="icon-btn" aria-label="Bildirimler">🔔</button>
+    </header>
+
+    <section class="search-box">
+      <input id="searchInput" type="text" placeholder="Ürün ara..." />
+    </section>
+
+    <section class="category-row" id="categoryRow">
+      <button class="chip active" data-category="all">Tümü</button>
+      <button class="chip" data-category="1">Elektronik</button>
+      <button class="chip" data-category="2">Giyim</button>
+      <button class="chip" data-category="3">Ev</button>
+    </section>
+
+    <section class="cards" id="productList"></section>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active">🏠<span>Ana Sayfa</span></button>
+      <button class="nav-item">🔎<span>Keşfet</span></button>
+      <button class="nav-item">🛒<span>Sepet</span></button>
+      <button class="nav-item">👤<span>Profil</span></button>
+    </nav>
+  </main>
+
+  <template id="productTemplate">
+    <article class="card">
+      <div class="badge">YENİ</div>
+      <h2 class="name"></h2>
+      <p class="meta"></p>
+      <div class="card-footer">
+        <strong class="price"></strong>
+        <button class="icon-btn">+</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
